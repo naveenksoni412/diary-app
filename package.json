@@ -1,0 +1,34 @@
+{
+  "name": "nkes-diary",
+  "version": "1.0.0",
+  "description": "NKES Diary Application",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build-deb": "electron-builder --linux deb",
+    "build-appimage": "electron-builder --linux AppImage"
+  },
+  "keywords": ["diary", "journal", "github"],
+  "author": "Naveen K Soni<naveenksoni412@gmail.com>",
+  "homepage": "https://github.com",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  },
+  "build": {
+    "appId": "com.nkes.diary",
+    "productName": "NKES Diary",
+    "linux": {
+      "target": ["deb", "AppImage"],
+      "category": "Office",
+      "icon": "icon.png"
+    },
+    "files": [
+      "index.html",
+      "main.js",
+      "icon.png"
+    ]
+  }
+}
